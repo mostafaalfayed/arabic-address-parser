@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-address-parser"
+version = "1.0.0"
+description = "يحلّل العنوان العربي الحر إلى شارع ومبنى ودور وشقة وحي ومدينة ومحافظة مع مفتاح موحّد"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mostafa Fayed" }]
+keywords = ["arabic", "address", "parser", "egypt", "gulf", "عنوان", "عربي"]
+dependencies = []
+
+[project.scripts]
+arabic-address-parser = "arabic_address_parser.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/mostafaalfayed/arabic-address-parser"
+
+[tool.setuptools]
+packages = ["arabic_address_parser"]
